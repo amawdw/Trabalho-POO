@@ -1,5 +1,6 @@
 # Trabalho-POO
-Sistema de administração de escola
+Sistema de administração de escola 
+Participantes: Arthur Monte, Luiz Lucena, Amanda Ribeiro
 # Sistema de Gerenciamento de Turmas e Alunos
 
 ## Descrição
